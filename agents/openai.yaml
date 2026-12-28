@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 307"
-  short_description: "生活小记：把照片里被记住的瞬间收成一个圆润、干刷纸感的温暖生活小符号"
+  short_description: "彩块小印记·蜡笔干刷·器物养护卡：把照片里被记住的瞬间收成一个圆润、干刷纸感的温暖生活小符号"
   default_prompt: "Use $xxd-panel-307 to turn my photo into Little Home Note artwork."

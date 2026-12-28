@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 307｜Little Home Note: keeps the photo and compresses a remembered moment into one small, warm domestic icon — soft rounded flat colour blocks and slightly clumsy, imperfect hand-drawn contours, coloured-pencil and wax-pastel grain, dry-brush pigment, slight fading and a matte old-paper surface. A gentle lived-in palette such as milk white, mist blue, sage green, mustard yellow, coral orange and soft pink; the icon floats small in wide whitespace, and any text is a tiny elegant hand-printed label rather than a title. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-307 or asks for a cosy, warm, naive domestic icon, home-life symbol or tactile little mark from a photo.",
-  "short_description": "生活小记：把照片里被记住的瞬间收成一个圆润、干刷纸感的温暖生活小符号",
+  "short_description": "彩块小印记·蜡笔干刷·器物养护卡：把照片里被记住的瞬间收成一个圆润、干刷纸感的温暖生活小符号",
   "zh-CN": {
-    "name": "生活小记",
+    "name": "彩块小印记·蜡笔干刷·器物养护卡",
+    "old_name": "生活小记",
+    "open": "带蜡笔颗粒的彩色图形印在米白粗纸上，常配着几行小字。原来的树林、木桌和蓝墙都退了场。",
+    "points": [
+      {
+        "title": "冷镜头变成粗纸牌",
+        "text": "相机镜头那张，冷滑的黑镜筒和镀膜换成了带飞白的粗蜡笔涂抹。它看着像一块沾了蜡粉的厚纸圆牌，摸上去还带着干涩的纸纹。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "悬在半空的蜜珠",
+        "text": "蜂巢那张，毛糙的蜡笔白线勾出三块蜜块，边缘还带着纸纹。底端蜜浆往外漫开，两边各悬一颗蜜珠，看着下一秒就要滴落。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "写提示词时，给两样东西分好工。带蜡笔干刷的鲜亮色块负责抢眼，把物件压成圆润符号。大块粗纸和细小注释在后面托底，把周围让给纸面。",
+    "trick_prompt": "米白纤维粗纸底，大面积留白；主体简化为小尺度圆润符号，用平涂色块与手工微拙轮廓，带蜡笔颗粒和干刷飞白；下方配极细小印刷体注释。",
+    "when": "拍形状清楚的日常物件时就能用：两罐果酱、几条花围裙、一件白卫衣，或者一个正面的镜头。",
     "tagline": "保留原照片，把一个被记住的瞬间收成一个温暖的生活小符号。",
     "look": "照片保持原样，设计部分只取一眼就有感觉的那个形：圆润的大色块配上略笨、不对称的手绘轮廓，比例不追求准确。表面有彩铅和蜡笔的颗粒、干刷痕迹和轻微掉色，哑光，像印在旧纸上。颜色温和有生活气，如奶白、雾蓝、鼠尾草绿、芥末黄、珊瑚橙、柔粉。符号很小，像漂在空白里；如果有文字，只是一行细小优雅的标签字，不做标题。",
     "traits": ["温暖现代", "圆润色块", "干刷纸感", "生活气息", "小尺度留白"],
