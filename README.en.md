@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 307｜Little Home Note
+# XXD Panel 307｜Little Colour-Block Mark · Dry Crayon · Object Care Card
 
 **Keeps your photo and turns one remembered moment into a small, warm domestic symbol.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Bright shapes with a dry-crayon grain sit on off-white, rough paper, often with a few small lines of text. The woods, wooden table and blue wall have slipped out of view.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A cold lens becomes a rough paper badge"><br><strong>A cold lens becomes a rough paper badge</strong><br>In the camera-lens image, the cool, slick black barrel and lens coating give way to rough crayon marks with dry, broken patches. It looks like a thick, round paper badge dusted with wax, with a papery texture you can almost feel.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Honey beads hanging in mid-air"><br><strong>Honey beads hanging in mid-air</strong><br>In the honeycomb image, rough white crayon lines outline three blocks of honey, with the paper grain showing at the edges. Honey spreads out from the bottom, and a bead hangs on either side, each looking ready to drip.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When you write a prompt, give the two elements separate jobs. Bright blocks of colour with dry-crayon texture draw the eye and reduce the object to a rounded symbol. A broad stretch of rough paper and tiny notes sit back and support it, leaving plenty of paper showing around the symbol.
+
+Copy this line:
+
+> Off-white fibrous rough-paper background, large areas of blank space; simplify the subject into a small rounded symbol, with flat colour blocks and slightly wonky hand-drawn contours, wax-crayon grain and dry-brush white gaps; add tiny printed notes underneath.
+
+**When to use it:** Use this for everyday objects with clear shapes: two jars of jam, a few floral aprons, a white hoodie, or a camera lens viewed straight on.
+
+**Formerly:** Little Home Note<br>**Keywords:** Warm modern · Rounded colour blocks · Dry-brush paper · Everyday life · Small scale, wide space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 307 prompt.
 
-- **What it looks like:** The photo stays as it is. The design keeps only the shape that carries the feeling: soft, rounded colour blocks with slightly clumsy, asymmetric hand-drawn contours, with no attempt at exact proportions. The surface shows coloured-pencil and wax-pastel grain, dry-brush marks and slight fading, matte as if printed on old paper. Colours are gentle and lived-in, such as milk white, mist blue, sage green, mustard yellow, coral orange and soft pink. The symbol is small and seems to float in empty space; any text is one tiny, elegant label line, never a title.
-- **Keywords:** Warm modern · Rounded colour blocks · Dry-brush paper · Everyday life · Small scale, wide space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

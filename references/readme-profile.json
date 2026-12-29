@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 307｜Little Home Note: keeps the photo and compresses a remembered moment into one small, warm domestic icon — soft rounded flat colour blocks and slightly clumsy, imperfect hand-drawn contours, coloured-pencil and wax-pastel grain, dry-brush pigment, slight fading and a matte old-paper surface. A gentle lived-in palette such as milk white, mist blue, sage green, mustard yellow, coral orange and soft pink; the icon floats small in wide whitespace, and any text is a tiny elegant hand-printed label rather than a title. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-307 or asks for a cosy, warm, naive domestic icon, home-life symbol or tactile little mark from a photo.",
+  "skill_description": "XXD Panel 307｜Little Colour-Block Mark · Dry Crayon · Object Care Card: keeps the photo and compresses a remembered moment into one small, warm domestic icon — soft rounded flat colour blocks and slightly clumsy, imperfect hand-drawn contours, coloured-pencil and wax-pastel grain, dry-brush pigment, slight fading and a matte old-paper surface. A gentle lived-in palette such as milk white, mist blue, sage green, mustard yellow, coral orange and soft pink; the icon floats small in wide whitespace, and any text is a tiny elegant hand-printed label rather than a title. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-307 or asks for a cosy, warm, naive domestic icon, home-life symbol or tactile little mark from a photo. Formerly Little Home Note.",
   "short_description": "彩块小印记·蜡笔干刷·器物养护卡：把照片里被记住的瞬间收成一个圆润、干刷纸感的温暖生活小符号",
   "zh-CN": {
     "name": "彩块小印记·蜡笔干刷·器物养护卡",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Little Home Note",
+    "name": "Little Colour-Block Mark · Dry Crayon · Object Care Card",
+    "old_name": "Little Home Note",
+    "open": "Bright shapes with a dry-crayon grain sit on off-white, rough paper, often with a few small lines of text. The woods, wooden table and blue wall have slipped out of view.",
+    "points": [
+      {
+        "title": "A cold lens becomes a rough paper badge",
+        "text": "In the camera-lens image, the cool, slick black barrel and lens coating give way to rough crayon marks with dry, broken patches. It looks like a thick, round paper badge dusted with wax, with a papery texture you can almost feel.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Honey beads hanging in mid-air",
+        "text": "In the honeycomb image, rough white crayon lines outline three blocks of honey, with the paper grain showing at the edges. Honey spreads out from the bottom, and a bead hangs on either side, each looking ready to drip.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "When you write a prompt, give the two elements separate jobs. Bright blocks of colour with dry-crayon texture draw the eye and reduce the object to a rounded symbol. A broad stretch of rough paper and tiny notes sit back and support it, leaving plenty of paper showing around the symbol.",
+    "trick_prompt": "Off-white fibrous rough-paper background, large areas of blank space; simplify the subject into a small rounded symbol, with flat colour blocks and slightly wonky hand-drawn contours, wax-crayon grain and dry-brush white gaps; add tiny printed notes underneath.",
+    "when": "Use this for everyday objects with clear shapes: two jars of jam, a few floral aprons, a white hoodie, or a camera lens viewed straight on.",
     "tagline": "Keeps your photo and turns one remembered moment into a small, warm domestic symbol.",
     "look": "The photo stays as it is. The design keeps only the shape that carries the feeling: soft, rounded colour blocks with slightly clumsy, asymmetric hand-drawn contours, with no attempt at exact proportions. The surface shows coloured-pencil and wax-pastel grain, dry-brush marks and slight fading, matte as if printed on old paper. Colours are gentle and lived-in, such as milk white, mist blue, sage green, mustard yellow, coral orange and soft pink. The symbol is small and seems to float in empty space; any text is one tiny, elegant label line, never a title.",
     "traits": ["Warm modern", "Rounded colour blocks", "Dry-brush paper", "Everyday life", "Small scale, wide space"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "暮らしの小記",
-    "tagline": "写真はそのままに、心に残ったひとときを温かな暮らしの小さなシンボルにします。",
+    "name": "色面の小さな印・クレヨンのかすれ塗り・道具の手入れ札",
+    "old_name": "暮らしの小記",
+    "open": "クレヨンの粒感が残るカラフルな図柄を、生成り色の粗い紙に刷り、そばに小さな文字を数行添えます。もとの森や木のテーブル、青い壁は画面から退きます。",
+    "points": [
+      {
+        "title": "冷たいレンズが厚紙の札に",
+        "text": "カメラレンズの絵では、ひんやり滑らかな黒い鏡筒とコーティングが、白くかすれたクレヨンの塗りに変わっています。クレヨンの粉がついた厚紙の丸い札のようで、触れれば紙の乾いた手触りまで伝わってきそうです。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "宙に浮く蜜の粒",
+        "text": "蜂の巣の絵では、毛羽立ったクレヨンの白い線が3つの蜂の巣のかけらを描き、縁には紙の質感も残っています。下端では蜜が外へ広がり、左右に蜜のしずくが1つずつ浮かび、今にも落ちそうです。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "プロンプトでは、2つの要素に役割を分けます。クレヨンのかすれ塗りを使った鮮やかな色の塊が目を引き、物を丸みのある記号にします。広い面積を占めるざら紙と小さな注釈が後ろで支え、周囲に紙の余白を残します。",
+    "trick_prompt": "生成り色の繊維が見えるざら紙、広い余白。主役は小さく丸みのある記号に簡略化し、ベタ塗りの色面と手仕事らしい少し不揃いで素朴な輪郭、クレヨンのかすれ塗りによる粒感と白いかすれを加える。下部に極小の印刷体注釈。",
+    "when": "形がはっきりした日用品を撮るときに使えます。ジャムの瓶が2つ、花柄のエプロンが数枚、白いパーカーが1着、または正面から見たレンズなどです。",
+    "tagline": "元の写真を残したまま、心に残るひとときを、温かな暮らしの小さなシンボルに仕立てます。",
     "look": "写真はそのまま残し、デザイン側は見た瞬間に気持ちが動くその形だけを取り出します。丸みのある大きな色面に、少し不器用で左右非対称な手描きの輪郭を合わせ、比率の正確さは求めません。表面には色鉛筆やクレヨンの粒子、ドライブラシの跡、わずかな色抜けがあり、古い紙に刷ったようなマットな質感です。色は穏やかで暮らしの気配があり、ミルクホワイト、霧のような青、セージグリーン、マスタード、コーラルオレンジ、淡いピンクなどです。シンボルは小さく余白に浮かぶように置かれ、文字があっても細く上品なラベルの一行で、見出しにはしません。",
-    "traits": ["温かなモダン", "丸い色面", "ドライブラシと紙", "暮らしの気配", "小さく、広い余白"],
+    "traits": ["温かみのあるモダンな雰囲気", "丸みのある色面", "ドライブラシの紙の質感", "暮らしの気配", "小さなモチーフと広い余白"],
     "good": [
       "家の小物や日常のひととき：ティーポット、スリッパ、ソファで丸くなる猫、干した洗濯物",
       "ぬくもりのある私的な写真：朝食のテーブル、窓辺の植物、マグカップを包む手",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "일상의 작은 기록",
-    "tagline": "원래 사진은 그대로 두고, 기억에 남은 한 순간을 따뜻한 생활의 작은 심벌로 담습니다.",
+    "name": "색면 도장 · 크레용 드라이 터치 · 물건 손질 카드",
+    "old_name": "일상의 작은 기록",
+    "open": "크레용 알갱이가 살아 있는 색색의 도형이 미색의 거친 종이에 찍혀 있고, 작은 글씨 몇 줄이 곁들여져 있어요. 원래 있던 숲과 나무 탁자, 파란 벽은 자취를 감췄어요.",
+    "points": [
+      {
+        "title": "차가운 렌즈가 거친 종이 원형판으로",
+        "text": "카메라 렌즈 그림은 차갑고 매끈한 검은 렌즈통과 코팅막 대신, 군데군데 흰 종이가 비치는 거친 크레용 드라이 터치로 그렸어요. 왁스 가루가 묻은 두툼한 종이 원형 카드처럼 보여요. 만져 보면 종이 결도 까슬하게 느껴질 것 같아요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "허공에 매달린 꿀방울",
+        "text": "벌집 그림에는 거칠거칠한 크레용 흰 선으로 벌집 모양 꿀덩이 세 개의 윤곽을 그렸고, 가장자리에는 종이 결이 드러나요. 아래쪽에서는 꿀이 바깥으로 흘러나오고, 양옆에는 꿀방울이 하나씩 매달려 있어요. 금방이라도 떨어질 것 같아요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "프롬프트를 쓸 때 두 요소의 역할을 나눠 주세요. 크레용 드라이 터치가 살아 있는 선명한 색면은 시선을 끌어요. 사물은 둥글고 부드러운 기호로 압축해요. 넓은 거친 종이와 작은 글씨 주석이 뒤에서 받쳐 주고, 주변은 넓은 여백으로 비워 둬요.",
+    "trick_prompt": "미색 섬유질 거친 종이 바탕, 넓은 여백; 주인공은 작은 크기의 둥글고 부드러운 기호로 단순화하고, 평면 색면과 손으로 그린 약간 서툰 윤곽선을 사용하며, 크레용 드라이 터치의 알갱이와 드라이 브러시의 흰 여백을 살림; 아래쪽에 아주 작고 가는 인쇄체 주석 배치.",
+    "when": "형태가 분명한 일상용품을 찍을 때 쓸 수 있어요. 잼병 두 개, 꽃무늬 앞치마 몇 장, 흰 후드티 한 벌, 또는 정면에서 본 렌즈 하나에 잘 맞아요.",
+    "tagline": "원본 사진은 그대로 두고, 기억에 남는 순간을 따뜻한 생활 속 작은 기호로 담아내요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 보자마자 마음이 가는 그 형태만 가져옵니다. 둥글고 부드러운 큰 색면에 조금 서툴고 비대칭인 손그림 윤곽을 더하며, 비율은 정확함을 따지지 않습니다. 표면에는 색연필과 크레용 입자, 마른 붓 자국, 살짝 바랜 색이 남아 있어 옛 종이에 찍은 듯한 무광 느낌입니다. 색은 온화하고 생활의 기운이 있어 밀크 화이트, 안개 낀 파랑, 세이지 그린, 머스터드, 코랄 오렌지, 연분홍 같은 색을 씁니다. 심벌은 작게 여백 속에 떠 있는 듯 놓이고, 글자가 있다면 가늘고 단정한 라벨 한 줄일 뿐 제목은 아닙니다.",
-    "traits": ["따뜻한 모던", "둥근 색면", "마른 붓과 종이", "생활의 기운", "작은 크기, 넓은 여백"],
+    "traits": ["따뜻한 현대적 분위기", "둥근 색면", "드라이 브러시 종이 질감", "생활감", "작은 소재와 넓은 여백"],
     "good": [
       "집 안의 작은 물건과 일상의 순간: 찻주전자, 슬리퍼, 소파에 웅크린 고양이, 널어 둔 빨래",
       "온기 있는 개인 사진: 아침 식탁, 창가의 화분, 머그컵을 감싼 손",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "مذكرة منزلية صغيرة",
-    "tagline": "يحتفظ بصورتك ويحوّل لحظة عالقة في الذاكرة إلى رمز منزلي صغير دافئ.",
+    "name": "كتل لونية صغيرة · ألوان شمعية جافة · بطاقة عناية بالأدوات",
+    "old_name": "مذكرة منزلية صغيرة",
+    "open": "تظهر أشكال ملوّنة بحبيبات الألوان الشمعية على ورق خشن بلون عاجي، وغالباً ما ترافقها بضعة أسطر صغيرة. تختفي الغابة الأصلية والطاولة الخشبية والجدار الأزرق من المشهد.",
+    "points": [
+      {
+        "title": "من عدسة باردة إلى قرص ورقي خشن",
+        "text": "في صورة عدسة الكاميرا، تحوّل جسم العدسة الأسود الأملس وطلاؤه العاكس إلى مسحات خشنة بالألوان الشمعية تتخللها فراغات بيضاء. تبدو العدسة كأنها قرص سميك من الورق عالق به غبار الشمع، ويبدو ملمسه جافاً وخشناً كملمس الورق.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "قطرتا عسل معلّقتان",
+        "text": "في صورة قرص العسل، تحدد بضعة خطوط بيضاء خشنة مرسومة بالألوان الشمعية ملامح ثلاث قطع من العسل، وتظهر حبيبات الورق على حوافها. ينساب العسل من أسفلها إلى الخارج، وتتدلّى قطرة على كل جانب، كأنها ستسقط في اللحظة التالية.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "عند كتابة الموجّه، وزّع الأدوار على عنصرين. تتولى الكتل اللونية الزاهية المرسومة بفرك جاف جذب العين واختزال الأشياء إلى رموز مستديرة. ويشكّل الورق الخشن الواسع والتعليقات الصغيرة خلفية هادئة، ويتركان الورق المحيط بها ظاهراً.",
+    "trick_prompt": "قاعدة من ورق عاجي خشن ذي ألياف، ومساحة بيضاء واسعة؛ اختزال العنصر الرئيسي إلى رموز صغيرة مستديرة، بكتل لونية مسطحة وحدود يدوية غير منتظمة قليلاً، مع حبيبات الألوان الشمعية وآثار جافة تكشف لون الورق؛ تعليقات مطبوعة دقيقة جداً في الأسفل.",
+    "when": "يناسب هذا الأسلوب تصوير أشياء يومية واضحة الشكل: مرطبانان من المربى، بضعة مآزر مزهرة، سترة بيضاء بقلنسوة، أو عدسة من الأمام.",
+    "tagline": "يحافظ على الصورة الأصلية، ويحوّل لحظةً باقيةً في الذاكرة إلى رمز صغير ودافئ من الحياة اليومية.",
     "look": "تبقى الصورة كما هي، ولا يأخذ التصميم إلا الشكل الذي يحمل الإحساس: مساحات لونية مستديرة ناعمة بخطوط يدوية خرقاء قليلاً وغير متناظرة، من دون سعي إلى دقة النِّسب. على السطح حبيبات الأقلام الملوّنة وأقلام الشمع وآثار الفرشاة الجافة وبهتان خفيف، بملمس مطفأ كأنه مطبوع على ورق قديم. الألوان هادئة فيها روح البيت، مثل أبيض الحليب والأزرق الضبابي وأخضر المريمية والأصفر الخردلي والبرتقالي المرجاني والوردي الناعم. الرمز صغير كأنه يطفو في الفراغ، والنص إن وُجد سطر رقيق أنيق كبطاقة صغيرة، لا عنوان.",
-    "traits": ["حداثة دافئة", "مساحات لونية مستديرة", "فرشاة جافة وورق", "روح الحياة اليومية", "حجم صغير وفراغ واسع"],
+    "traits": ["دفء معاصر", "كتل لونية مستديرة", "ملمس ورقي خشن وآثار فرك جاف", "روح الحياة اليومية", "رمز صغير ومساحة بيضاء واسعة"],
     "good": [
       "أشياء صغيرة ولحظات في البيت: إبريق شاي، خُفّ، قطة متكوّرة على الأريكة، غسيل منشور",
       "صور شخصية دافئة: مائدة فطور، نبتة قرب النافذة، يدان تحيطان بكوب",
